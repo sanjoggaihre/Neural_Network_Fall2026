@@ -12,6 +12,7 @@ Course notebooks that build up from a single neuron to generative networks. The 
 | [04_MNIST_Classification](04_MNIST_Classification/) | A deeper network for 28x28 handwritten digits | PyTorch |
 | [05_CatsDogs_Classifier](05_CatsDogs_Classifier/) | A CNN for cat and dog images, with steps to reduce overfitting | PyTorch |
 | [06_GAN](06_GAN/) | Two competing networks that generate digit images | PyTorch |
+| [Project](Project/) | Course project: a CNN that classifies shapes, comparing architectures, optimizers and training set sizes | PyTorch |
 
 Each folder has its own README explaining the code, the reasons behind it, the results and any unfinished parts.
 
@@ -41,11 +42,19 @@ Each folder has its own README explaining the code, the reasons behind it, the r
 │   ├── Classifier_CatsDogs-Visualization-Scaling-Dropout-DataAug.ipynb
 │   ├── Classifier_CatsDogs-Visualization-Scaling-Dropout-DataAug-with-regularization.ipynb
 │   └── Classifier_CatsDogs-Visualization-Scaling-Dropout-DataAug-with-regularization_and_batch_normalization.ipynb
-└── 06_GAN/
+├── 06_GAN/
+│   ├── README.md
+│   ├── GAN_MNIST_Ver0.ipynb
+│   ├── GAN_MNIST_Ver1.ipynb
+│   └── GAN_MNIST_Ver2.ipynb
+└── Project/
     ├── README.md
-    ├── GAN_MNIST_Ver0.ipynb
-    ├── GAN_MNIST_Ver1.ipynb
-    └── GAN_MNIST_Ver2.ipynb
+    ├── EE5410_Project_Report.pdf
+    ├── Classifier_Shapes_Architecture_1.ipynb
+    ├── Classifier_Shapes_Architecture_2.ipynb
+    ├── Classifier_Shapes_Architecture_3.ipynb
+    ├── Classifier_Shapes_Modification_1_1000_images.ipynb
+    └── Classifier_Shapes_Modification_2_6000_images.ipynb
 ```
 
 ## Running the notebooks
@@ -53,10 +62,10 @@ Each folder has its own README explaining the code, the reasons behind it, the r
 Install the libraries:
 
 ```bash
-pip install notebook numpy pandas matplotlib seaborn scikit-learn torch torchvision
+pip install notebook numpy pandas matplotlib seaborn scikit-learn torch torchvision torchinfo
 ```
 
-Then run `jupyter notebook` and open any notebook. The cats and dogs notebooks expect an NVIDIA GPU.
+Then run `jupyter notebook` and open any notebook. The cats and dogs notebooks expect an NVIDIA GPU. The project notebooks were written for Google Colab with a GPU.
 
 ## Data
 
@@ -69,5 +78,6 @@ Large data files are not included in this repository.
 | 04 | Downloaded automatically by the notebook |
 | 05 | Cat and dog images, needed separately |
 | 06 | `mnist_train.csv`, needed separately |
+| Project | Shape images, needed separately |
 
-For topics 05 and 06, change the file path in the notebook to where you saved the data.
+For topics 05, 06 and the project, change the file path in the notebook to where you saved the data.
