@@ -1,0 +1,6 @@
+*.csv
+*.zip
+*.pdf
+*.docx
+.DS_Store
+.ipynb_checkpoints/
