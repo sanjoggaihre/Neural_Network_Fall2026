@@ -2,7 +2,7 @@
 
 A single sigmoid neuron trained with gradient descent, written from scratch in NumPy.
 
-**Notebook:** `DeltaRuleTemplate.ipynb`
+**Notebook:** `DeltaRule.ipynb`
 
 ## What the code does
 

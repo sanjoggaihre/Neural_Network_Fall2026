@@ -16,7 +16,7 @@ CNNs use the spatial structure of images, which fully connected networks ignore.
 
 | Step | Notebook (`Classifier_CatsDogs-...`) | What we added | Why |
 |---|---|---|---|
-| 1 | `Template` | Baseline CNN | Starting point for comparison |
+| 1 | `basic` | Baseline CNN | Starting point for comparison |
 | 2 | `Visualization` | Plots of convolution outputs | See what the filters respond to |
 | 3 | `Visualization-Scaling` | Normalization with ImageNet mean and standard deviation | Put input channels on a similar scale |
 | 4 | `Visualization-Scaling-Dropout` | Dropout (0.2 after convolutions, 0.3 before the output) | Stop the network relying on a few features |

@@ -2,7 +2,7 @@
 
 A neural network with one hidden layer, written from scratch in NumPy, that classifies handwritten digits.
 
-**Notebook:** `BackPropTemplate.ipynb`
+**Notebook:** `BackProp.ipynb`
 
 ## What the code does
 

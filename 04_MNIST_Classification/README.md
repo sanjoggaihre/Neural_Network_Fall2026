@@ -2,7 +2,7 @@
 
 A fully connected network that classifies 28x28 handwritten digits.
 
-**Notebook:** `MNIST_Classification_Torch_Temp.ipynb`
+**Notebook:** `MNIST_Classification_Torch.ipynb`
 
 ## What the code does
 

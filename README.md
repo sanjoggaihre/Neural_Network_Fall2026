@@ -25,16 +25,16 @@ Each folder has its own README explaining the code, the reasons behind it, the r
 │   └── PerceptronUsingHebbsLearning.ipynb
 ├── 02_Delta_Rule/
 │   ├── README.md
-│   └── DeltaRuleTemplate.ipynb
+│   └── DeltaRule.ipynb
 ├── 03_Backpropagation/
 │   ├── README.md
-│   └── BackPropTemplate.ipynb
+│   └── BackProp.ipynb
 ├── 04_MNIST_Classification/
 │   ├── README.md
-│   └── MNIST_Classification_Torch_Temp.ipynb
+│   └── MNIST_Classification_Torch.ipynb
 ├── 05_CatsDogs_Classifier/
 │   ├── README.md
-│   ├── Classifier_CatsDogs-Template.ipynb
+│   ├── Classifier_CatsDogs-basic.ipynb
 │   ├── Classifier_CatsDogs-Visualization.ipynb
 │   ├── Classifier_CatsDogs-Visualization-Scaling.ipynb
 │   ├── Classifier_CatsDogs-Visualization-Scaling-Dropout.ipynb
@@ -43,9 +43,9 @@ Each folder has its own README explaining the code, the reasons behind it, the r
 │   └── Classifier_CatsDogs-Visualization-Scaling-Dropout-DataAug-with-regularization_and_batch_normalization.ipynb
 └── 06_GAN/
     ├── README.md
-    ├── GAN_MNIST_Ver0-Template.ipynb
-    ├── GAN_MNIST_Ver1-Template.ipynb
-    └── GAN_MNIST_Ver2-Template.ipynb
+    ├── GAN_MNIST_Ver0.ipynb
+    ├── GAN_MNIST_Ver1.ipynb
+    └── GAN_MNIST_Ver2.ipynb
 ```
 
 ## Running the notebooks

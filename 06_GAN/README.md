@@ -16,9 +16,9 @@ The earlier projects classify existing data. A GAN creates new data instead. We 
 
 | Notebook | Changes | Why |
 |---|---|---|
-| `GAN_MNIST_Ver0-Template.ipynb` | Sigmoid activations, mean squared error, SGD, one random input | Simple baseline |
-| `GAN_MNIST_Ver1-Template.ipynb` | LeakyReLU, layer normalization, binary cross-entropy, Adam | Reduce vanishing gradients and saturation, and use a loss suited to real/fake classification |
-| `GAN_MNIST_Ver2-Template.ipynb` | Version 1 with 100 random inputs to the generator | Give the generator more randomness for more varied images |
+| `GAN_MNIST_Ver0.ipynb` | Sigmoid activations, mean squared error, SGD, one random input | Simple baseline |
+| `GAN_MNIST_Ver1.ipynb` | LeakyReLU, layer normalization, binary cross-entropy, Adam | Reduce vanishing gradients and saturation, and use a loss suited to real/fake classification |
+| `GAN_MNIST_Ver2.ipynb` | Version 1 with 100 random inputs to the generator | Give the generator more randomness for more varied images |
 
 ## Results
 
